@@ -13,6 +13,9 @@
     <thead>
         <tr>
                 <th>
+                    @Html.DisplayNameFor(model => model.Timestamp)
+                </th>
+                <th>
                     @Html.DisplayNameFor(model => model.Amount)
                 </th>
                 <th>
@@ -36,6 +39,9 @@
     <tbody>
 @foreach (var item in Model) {
         <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Timestamp)
+            </td>
             <td>
                 @Html.DisplayFor(modelItem => item.Amount)
             </td>
@@ -67,7 +73,7 @@
 
 <h2>Upload</h2>
 
-<form method="post" enctype="multipart/form-data" asp-controller="UploadFiles" asp-action="Index">
+<form method="post" enctype="multipart/form-data" asp-controller="Transactions" asp-action="Upload">
     <div class="form-group">
         <div class="col-md-10">
             <p>Upload one or more files using this form:</p>

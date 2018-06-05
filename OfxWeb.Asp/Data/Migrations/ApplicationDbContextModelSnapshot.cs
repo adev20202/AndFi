@@ -210,6 +210,8 @@ namespace OfxWeb.Asp.Data.Migrations
 
                     b.Property<string>("SubCategory");
 
+                    b.Property<DateTime>("Timestamp");
+
                     b.HasKey("ID");
 
                     b.HasIndex("AccountID");
