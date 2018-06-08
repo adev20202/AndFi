@@ -193,14 +193,16 @@ namespace OfxWeb.Asp.Data.Migrations
 
             modelBuilder.Entity("OfxWeb.Asp.Models.Payee", b =>
                 {
-                    b.Property<string>("Name")
+                    b.Property<int>("ID")
                         .ValueGeneratedOnAdd();
 
                     b.Property<string>("Category");
 
+                    b.Property<string>("Name");
+
                     b.Property<string>("SubCategory");
 
-                    b.HasKey("Name");
+                    b.HasKey("ID");
 
                     b.ToTable("Payees");
                 });
