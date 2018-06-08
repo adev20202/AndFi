@@ -191,6 +191,20 @@ namespace OfxWeb.Asp.Data.Migrations
                     b.ToTable("AspNetUsers");
                 });
 
+            modelBuilder.Entity("OfxWeb.Asp.Models.Payee", b =>
+                {
+                    b.Property<string>("Name")
+                        .ValueGeneratedOnAdd();
+
+                    b.Property<string>("Category");
+
+                    b.Property<string>("SubCategory");
+
+                    b.HasKey("Name");
+
+                    b.ToTable("Payees");
+                });
+
             modelBuilder.Entity("OfxWeb.Asp.Models.Transaction", b =>
                 {
                     b.Property<int>("ID")
