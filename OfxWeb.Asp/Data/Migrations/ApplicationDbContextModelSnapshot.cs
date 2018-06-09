@@ -220,7 +220,7 @@ namespace OfxWeb.Asp.Data.Migrations
 
                     b.Property<string>("SubCategory");
 
-                    b.Property<int?>("TransactionID");
+                    b.Property<int>("TransactionID");
 
                     b.HasKey("ID");
 
@@ -306,7 +306,8 @@ namespace OfxWeb.Asp.Data.Migrations
                 {
                     b.HasOne("OfxWeb.Asp.Models.Transaction")
                         .WithMany("Splits")
-                        .HasForeignKey("TransactionID");
+                        .HasForeignKey("TransactionID")
+                        .OnDelete(DeleteBehavior.Cascade);
                 });
 
             modelBuilder.Entity("OfxWeb.Asp.Models.Transaction", b =>
