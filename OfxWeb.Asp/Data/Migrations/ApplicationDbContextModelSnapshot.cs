@@ -207,6 +207,28 @@ namespace OfxWeb.Asp.Data.Migrations
                     b.ToTable("Payees");
                 });
 
+            modelBuilder.Entity("OfxWeb.Asp.Models.Split", b =>
+                {
+                    b.Property<int>("ID")
+                        .ValueGeneratedOnAdd();
+
+                    b.Property<decimal>("Amount");
+
+                    b.Property<string>("Category");
+
+                    b.Property<string>("Memo");
+
+                    b.Property<string>("SubCategory");
+
+                    b.Property<int?>("TransactionID");
+
+                    b.HasKey("ID");
+
+                    b.HasIndex("TransactionID");
+
+                    b.ToTable("Split");
+                });
+
             modelBuilder.Entity("OfxWeb.Asp.Models.Transaction", b =>
                 {
                     b.Property<int>("ID")
@@ -278,6 +300,13 @@ namespace OfxWeb.Asp.Data.Migrations
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade);
+                });
+
+            modelBuilder.Entity("OfxWeb.Asp.Models.Split", b =>
+                {
+                    b.HasOne("OfxWeb.Asp.Models.Transaction")
+                        .WithMany("Splits")
+                        .HasForeignKey("TransactionID");
                 });
 
             modelBuilder.Entity("OfxWeb.Asp.Models.Transaction", b =>
