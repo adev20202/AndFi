@@ -272,6 +272,8 @@ namespace OfxWeb.Asp.Data.Migrations
 
                     b.Property<string>("Payee");
 
+                    b.Property<string>("ReceiptUrl");
+
                     b.Property<string>("SubCategory");
 
                     b.Property<DateTime>("Timestamp");
