@@ -220,6 +220,8 @@ namespace OfxWeb.Asp.Data.Migrations
 
                     b.Property<string>("Name");
 
+                    b.Property<bool?>("Selected");
+
                     b.Property<string>("SubCategory");
 
                     b.HasKey("ID");
