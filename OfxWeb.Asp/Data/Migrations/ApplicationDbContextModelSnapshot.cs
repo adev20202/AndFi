@@ -210,6 +210,27 @@ namespace OfxWeb.Asp.Data.Migrations
                     b.ToTable("BudgetTxs");
                 });
 
+            modelBuilder.Entity("OfxWeb.Asp.Models.CategoryMap", b =>
+                {
+                    b.Property<int>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
+
+                    b.Property<string>("Category");
+
+                    b.Property<string>("Key1");
+
+                    b.Property<string>("Key2");
+
+                    b.Property<string>("Key3");
+
+                    b.Property<string>("SubCategory");
+
+                    b.HasKey("ID");
+
+                    b.ToTable("CategoryMaps");
+                });
+
             modelBuilder.Entity("OfxWeb.Asp.Models.Payee", b =>
                 {
                     b.Property<int>("ID")
