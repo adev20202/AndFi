@@ -251,33 +251,6 @@ namespace YoFi.AspNet.Data.Migrations
                     b.ToTable("BudgetTxs");
                 });
 
-            modelBuilder.Entity("YoFi.AspNet.Models.CategoryMap", b =>
-                {
-                    b.Property<int>("ID")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int")
-                        .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
-
-                    b.Property<string>("Category")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Key1")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Key2")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Key3")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("SubCategory")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("ID");
-
-                    b.ToTable("CategoryMaps");
-                });
-
             modelBuilder.Entity("YoFi.AspNet.Models.Payee", b =>
                 {
                     b.Property<int>("ID")
