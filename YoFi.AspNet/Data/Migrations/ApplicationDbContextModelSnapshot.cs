@@ -327,7 +327,7 @@ namespace YoFi.AspNet.Data.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Category")
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.Property<bool?>("Hidden")
                         .HasColumnType("bit");
@@ -353,6 +353,8 @@ namespace YoFi.AspNet.Data.Migrations
                     b.HasKey("ID");
 
                     b.HasIndex("AccountID");
+
+                    b.HasIndex("Timestamp", "Category");
 
                     b.ToTable("Transactions");
                 });
