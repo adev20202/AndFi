@@ -348,7 +348,7 @@ namespace YoFi.AspNet.Data.Migrations
                         .HasColumnType("bit");
 
                     b.Property<DateTime>("Timestamp")
-                        .HasColumnType("datetime2");
+                        .HasColumnType("date");
 
                     b.HasKey("ID");
 
