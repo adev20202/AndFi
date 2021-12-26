@@ -354,7 +354,7 @@ namespace YoFi.AspNet.Data.Migrations
 
                     b.HasIndex("AccountID");
 
-                    b.HasIndex("Timestamp", "Category");
+                    b.HasIndex("Timestamp", "Hidden", "Category");
 
                     b.ToTable("Transactions");
                 });
