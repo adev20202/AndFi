@@ -15,7 +15,7 @@ namespace YoFi.AspNet.Data.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "3.1.21")
+                .HasAnnotation("ProductVersion", "3.1.22")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128)
                 .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
 
@@ -295,9 +295,6 @@ namespace YoFi.AspNet.Data.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Memo")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("SubCategory")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<int>("TransactionID")
