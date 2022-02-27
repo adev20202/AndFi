@@ -281,6 +281,34 @@ namespace YoFi.AspNet.Data.Migrations
                     b.ToTable("Payees");
                 });
 
+            modelBuilder.Entity("YoFi.Core.Models.Receipt", b =>
+                {
+                    b.Property<int>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
+
+                    b.Property<decimal?>("Amount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("Filename")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Memo")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("Timestamp")
+                        .HasColumnType("date");
+
+                    b.HasKey("ID");
+
+                    b.ToTable("Receipts");
+                });
+
             modelBuilder.Entity("YoFi.Core.Models.Split", b =>
                 {
                     b.Property<int>("ID")
