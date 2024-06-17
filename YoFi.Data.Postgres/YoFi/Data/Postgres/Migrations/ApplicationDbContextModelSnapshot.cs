@@ -318,7 +318,7 @@ namespace YoFi.Data.Postgres.Migrations
                         .HasColumnType("boolean");
 
                     b.Property<DateTime>("Timestamp")
-                        .HasColumnType("date");
+                        .HasColumnType("timestamp without time zone");
 
                     b.HasKey("ID");
 
